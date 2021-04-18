@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-First wiki page
+First wiki page. Welcome
